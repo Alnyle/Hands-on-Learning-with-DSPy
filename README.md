@@ -78,17 +78,6 @@ Open `01_intro.ipynb` for the main DSPy walkthrough. Run the cells sequentially 
 ```bash
 ollama serve
 ```
-
-Run the setup script with:
-
-```bash
-uv run main.py
-```
-
-`main.py` loads environment variables and creates an Ollama LM named by `QWEN_MODEL`.
-
-`Lesson_2.ipynb` demonstrates OpenAI usage and includes helper imports used by the original lesson environment. Those helper files may not be part of this repository, so use the notebook cells as reference or provide an equivalent `OPENAI_API_KEY` in `.env`.
-
 ## Core example
 
 DSPy separates the task interface from the prompting strategy:
